@@ -11,11 +11,11 @@ dependencies = [
     "google-adk>=1.4.2",
     "google-genai>=1.21.1",
     "litellm==1.73.0",
-    "mcp>=1.9.4",
+    "mcp>=1.30.0",
     "openai>=1.88.0",
     "pydantic>=2.11.7",
     "pyright>=1.1.402",
-    "python-dotenv>=1.1.0",
+    "python-dotenv>=1.2.2",
     "pyyaml>=6.0.2",
     "uvicorn>=0.34.3",
 ]
